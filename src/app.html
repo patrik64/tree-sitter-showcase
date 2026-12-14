@@ -4,6 +4,9 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="text-scale" content="scale" />
+		<!-- In app.html rather than +layout.svelte: with ssr = false, <svelte:head> only
+		     renders after hydration, so the browser would request /favicon.ico first. -->
+		<link rel="icon" href="%sveltekit.assets%/favicon.svg" />
 		%sveltekit.head%
 	</head>
 	<body data-sveltekit-preload-data="hover">
